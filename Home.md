@@ -14,3 +14,5 @@ for participant  { 127.0.0.1:525 } ;
 
 select { * }
 from { testtable };
+
+DELETE FROM { t1 };
