@@ -16,3 +16,6 @@ select { * }
 from { testtable };
 
 DELETE FROM { t1 };
+
+UPDATE { tableName } SET { col 1 = value1, col 2 = value 2 }
+WHERE { ( condition 1 ) ... }
